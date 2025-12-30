@@ -1,4 +1,4 @@
-# AdvisorPro ¨C Financial Advisory Management Platform
+# AdvisorPro â€“ Financial Advisory Management Platform
 
 AdvisorPro is a full-stack financial advisory management system built with **ASP.NET Core Web API (.NET 8)** and **Angular**.
 
@@ -53,20 +53,20 @@ The application simulates an internal platform used by financial advisors to man
 
 ```text
 AdvisorPro
-©À©¤©¤ AdvisorPro.Api
-©¦   ©À©¤©¤ Controllers
-©¦   ©À©¤©¤ Security
-©¦   ©À©¤©¤ Seed
-©¦   ©À©¤©¤ Program.cs
-©¦   ©À©¤©¤ appsettings.example.json
-©¦   ©¸©¤©¤ advisorpro-web               // Angular frontend
-©À©¤©¤ AdvisorPro.Core
-©¦   ©À©¤©¤ Domain
-©¦   ©À©¤©¤ DTO
-©¦   ©¸©¤©¤ Enums
-©¸©¤©¤ AdvisorPro.Infrastructure
-    ©À©¤©¤ Data
-    ©¸©¤©¤ Migrations
+â”œâ”€â”€ AdvisorPro.Api
+â”‚   â”œâ”€â”€ Controllers
+â”‚   â”œâ”€â”€ Security
+â”‚   â”œâ”€â”€ Seed
+â”‚   â”œâ”€â”€ Program.cs
+â”‚   â”œâ”€â”€ appsettings.example.json
+â”‚   â””â”€â”€ advisorpro-web               // Angular frontend
+â”œâ”€â”€ AdvisorPro.Core
+â”‚   â”œâ”€â”€ Domain
+â”‚   â”œâ”€â”€ DTO
+â”‚   â””â”€â”€ Enums
+â””â”€â”€ AdvisorPro.Infrastructure
+    â”œâ”€â”€ Data
+    â””â”€â”€ Migrations
 ```
 
 ## Security Design
