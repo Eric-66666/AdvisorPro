@@ -1,0 +1,22 @@
+# .NET build outputs
+**/bin/
+**/obj/
+
+# ASP.NET Core secrets & config
+AdvisorPro.Api/appsettings.json
+**/appsettings.Development.json
+**/appsettings.Production.json
+**/appsettings.Local.json
+**/secrets.json
+
+# Frontend (Angular)
+**/node_modules/
+**/dist/
+
+# IDE / OS
+.vs/
+.idea/
+*.user
+*.suo
+*.log
+.DS_Store
