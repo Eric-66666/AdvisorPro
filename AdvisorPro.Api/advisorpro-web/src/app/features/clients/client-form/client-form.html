@@ -1,0 +1,60 @@
+<mat-card>
+    <h2>{{ isEditMode ? 'Edit Client' : 'Create Client'}}</h2>
+
+    <div *ngIf="loading" class="loading">
+        <mat-spinner mode="indeterminate"></mat-spinner>
+    </div>
+
+    <div *ngIf="error" class="error">
+        {{ error }}
+    </div>
+
+
+    <form [formGroup]="form" (ngSubmit)="onSubmit()" *ngIf="!loading">
+        <mat-form-field appearance="outline" class="full-width">
+            <mat-label>Name</mat-label>
+            <input matInput formControlName="name">
+            <mat-error *ngIf="form.get('name')?.hasError('required')">
+                Name is required
+            </mat-error>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="full-width">
+            <mat-label>Email</mat-label>
+            <input matInput formControlName="email">
+            <mat-error *ngIf="form.get('email')?.hasError('required')">
+                Email is required
+            </mat-error>
+            <mat-error *ngIf="form.get('email')?.hasError('email')">
+                Invalid Email
+            </mat-error>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="full-width">
+            <mat-label>Phone</mat-label>
+            <input matInput formControlName="phone">
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="full-width">
+            <mat-label>Risk Level</mat-label>
+            <mat-select formControlName="riskLevel">
+                <mat-option *ngFor="let level of riskLevel" [value]="level">{{level}}</mat-option>
+            </mat-select>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="full-width">
+            <mat-label>Investment Preferences</mat-label>
+            <textarea matInput rows="3" formControlName="investmentPreferences"></textarea>
+        </mat-form-field>
+
+        <div class="buttons">
+            <button type="submit" matButton="elevated" [disabled]="saving">
+                {{isEditMode ? "Save" : "Create"}}
+            </button>
+
+            <button type="button" matButton [disabled]="saving" (click)="onCancel()">
+                Cancel
+            </button>
+        </div>
+    </form>
+</mat-card>
